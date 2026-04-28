@@ -1,0 +1,14 @@
+{
+  "name": "puzzle-game",
+  "version": "1.0.0",
+  "description": "Sliding puzzle game with Vue.js frontend and Node.js backend",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"cd server && npm start\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
+
